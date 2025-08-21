@@ -1,0 +1,12 @@
+
+:root {
+  --polar-sky: #8EC5E5;
+  --pistachio-green: #93C572;
+  --peach-fuzz: #FFBE98;
+  --ink: #2b2b33;
+}
+body { font-family: 'Nunito', sans-serif; margin: 0; color: var(--ink); }
+header, footer { background: var(--polar-sky); padding: 1rem; }
+.btn { border: none; padding: 0.5rem 1rem; cursor: pointer; }
+.btn-primary { background: var(--pistachio-green); color: white; }
+.btn-ghost { background: transparent; border: 1px solid var(--pistachio-green); color: var(--pistachio-green); }

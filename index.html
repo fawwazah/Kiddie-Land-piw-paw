@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kiddie Land — Toko Mainan Anak</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="logo" href="#">
+        <img src="assets/svg/logo.svg" alt="Kiddie Land logo" width="44" height="44" />
+        <span>Kiddie Land</span>
+      </a>
+      <nav class="menu">
+        <a href="#terlaris">Terlaris</a>
+        <a href="#testimoni">Testimoni</a>
+        <a href="#kritik-saran">Kritik & Saran</a>
+        <button class="btn btn-primary open-cart">Keranjang <span class="cart-badge">0</span></button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="hero-text">
+        <h1>Mainan lucu, anak <span class="highlight">ceria</span>!</h1>
+        <p>Pilih mainan edukatif dan aman dengan desain menggemaskan untuk menemani tumbuh kembang si kecil.</p>
+        <div class="cta">
+          <a href="#terlaris" class="btn btn-primary">Lihat Terlaris</a>
+          <a href="#kritik-saran" class="btn btn-ghost">Kritik & Saran</a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="assets/svg/mascot-robot.svg" alt="maskot" />
+      </div>
+    </section>
+
+    <section id="terlaris" class="container section">
+      <h2>Produk Terlaris</h2>
+      <div class="slider">
+        <div class="slides"></div>
+        <button class="slider-prev">&#10094;</button>
+        <button class="slider-next">&#10095;</button>
+      </div>
+    </section>
+
+    <section id="testimoni" class="container section testimonials">
+      <h2>Testimoni Pelanggan</h2>
+      <div class="testi-grid">
+        <figure class="testi">
+          <img src="assets/svg/ava-1.svg" alt="" />
+          <blockquote>“Pengiriman cepat, kualitas aman buat anak.”</blockquote>
+          <figcaption>— Maya, Bandung</figcaption>
+        </figure>
+        <figure class="testi">
+          <img src="assets/svg/ava-2.svg" alt="" />
+          <blockquote>“Anak saya betah main balok susunnya, edukatif!”</blockquote>
+          <figcaption>— Rudi, Bogor</figcaption>
+        </figure>
+        <figure class="testi">
+          <img src="assets/svg/ava-3.svg" alt="" />
+          <blockquote>“Harga pas, desain lucu-lucu. Recommended.”</blockquote>
+          <figcaption>— Lina, Jakarta</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="kritik-saran" class="container section contact">
+      <h2>Kritik & Saran</h2>
+      <form class="contact-form">
+        <label>Nama<input type="text" /></label>
+        <label>Pesan<textarea></textarea></label>
+        <button class="btn btn-primary">Kirim</button>
+      </form>
+    </section>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>Alamat: Jl. Bersama ke arah yang lebih baik baik RT 00 RW 01</p>
+      </div>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
